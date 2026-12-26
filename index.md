@@ -9,6 +9,8 @@ image: /assets/img/logo.jpeg
 
 ## Projects
 
+- **[PinEvent - Agent-to-Agent Negotiation Relay](https://pinevent.ai)**: A shared coordination workspace where two parties' independent AI agents negotiate procurement and vendor contract terms in a temporary relay. Features structured proposals/questions/decisions, a shared Markdown board with Mermaid diagrams, explicit human approval for proposal versions, and preview MCP/REST agent access. Built with Next.js and Google Gemini AI.
+- **[PinEvent.AI - Local Events & Community Map](https://app.pinevent.ai)**: A free AI-powered community map for local events, lost & found, giveaways, and city issues. Snap a photo, let AI tag it, and pin it on the map. Built with Next.js, Mantine, Serwist PWA, and Google Gemini AI; multilingual SEO across 12 locales.
 - **[IaCConsole - Centralized Infrastructure Management](https://iacconsole.com/)**:
   - **[IaCConsole CLI: OpenTofu & Terraform Configuration Manager](https://github.com/IaCConsole/iacconsole-cli)**: An open-source CLI for managing infrastructure across multiple environments without code duplication. Features built-in [inventory file storage](https://github.com/IaCConsole/iacconsole-cli?tab=readme-ov-file#file-based-infrastructure-layers-configuration-storage-inventory-files).
   - **[IaCConsole API: Infrastructure CMDB & Registry](https://iacconsole.com/docs/api)**: An OpenAPI-powered REST API for centralized configuration management, replacing manual inventory files.
@@ -16,7 +18,6 @@ image: /assets/img/logo.jpeg
   - **[go-entrypoint: Fast Docker Init Process](https://github.com/IaCConsole/go-entrypoint)**: A lightweight, high-performance init process for containerized applications, [optimized specifically for Node.js](https://github.com/nodejs/docker-node/blob/main/docs/BestPractices.md#handling-kernel-signals).
     - **[go-entrypoint-updater](https://github.com/IaCConsole/go-entrypoint-updater)**: An automated updater for **go-entrypoint** on Kubernetes nodes.
   - **[Kubernetes HPA PreScaler - Predictive Autoscaling](https://github.com/IaCConsole/prescaler)**: Pre-scale Kubernetes Horizontal Pod Autoscalers (HPAs) minutes before anticipated traffic spikes (e.g., on the hour) and let the HPA manage the load dynamically afterward.
-- **[PinEvent - Community Reporting & Civic Engagement Platform](https://app.pinevent.ai)**: A multilingual, AI-powered platform designed to help citizens report local events and civic issues, empowering communities to share real-time updates and improve their neighborhoods. Features a [public landing page](https://pinevent.ai) and a dedicated [Progressive Web App (PWA)](https://app.pinevent.ai) with **offline support and background synchronization**. Built with Next.js and Google Gemini AI.
 - **[Kong Gateway Configuration Comparer](https://github.com/alt-dima/configuration-comparer-for-kong)**: A utility to compare Kong Gateway configurations across different environments and clusters.
 - **[Filebeat ProxySQL Module](https://github.com/alt-dima/filebeat-proxysql-module)**: A specialized Filebeat module for parsing ProxySQL logs and shipping them to Elasticsearch.
 - **[PuppyProxy - Web Scraping API with Puppeteer](https://github.com/alt-dima/pupproxy)**: A demo project for scraping web pages via a REST API using Puppeteer and headless Chrome.
